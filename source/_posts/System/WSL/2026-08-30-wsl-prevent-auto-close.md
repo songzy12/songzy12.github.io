@@ -1,7 +1,7 @@
 ---
 title: "Prevent WSL from Auto Closing"
 date: 2026-08-30T10:00:00+08:00
-categories: WSL
+categories: Windows - WSL
 ---
 
 By default, WSL2 automatically terminates its virtual machine when all terminal sessions are closed or after being idle. To keep WSL running continuously in the background (for daemons, background services, Docker, or SSH), you can use the following methods.

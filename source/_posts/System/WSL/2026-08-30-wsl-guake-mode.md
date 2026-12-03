@@ -1,7 +1,7 @@
 ---
 title: "WSL Guake Mode"
 date: 2026-08-30T12:00:00+08:00
-categories: WSL
+categories: Windows - WSL
 ---
 
 Configure a Windows Terminal shortcut to toggle Quake mode.

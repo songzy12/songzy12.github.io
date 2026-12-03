@@ -1,6 +1,6 @@
 ---
 title: "V2Ray Client - Ubuntu"
-date: 2026-12-03T04:12:25+00:00
+date: 2026-12-02T04:12:25+00:00
 categories: Network
 ---
 

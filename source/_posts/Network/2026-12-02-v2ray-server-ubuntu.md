@@ -1,6 +1,6 @@
 ---
 title: "V2Ray Server - Ubuntu"
-date: 2026-12-03T10:08:09+08:00
+date: 2026-12-02T10:08:09+08:00
 categories: Network
 ---
 
