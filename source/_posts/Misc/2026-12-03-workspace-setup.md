@@ -256,10 +256,3 @@ sudo service docker restart
 ```
 docker info
 ```
-
-## system monitor 
-
-```
-sudo apt install gnome-system-monitor
-sudo apt install gnome-shell-extension-system-monitor
-```
