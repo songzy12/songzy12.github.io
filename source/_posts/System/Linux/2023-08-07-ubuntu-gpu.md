@@ -2,7 +2,7 @@
 layout: post
 title: "T470 Ubuntu GPU"
 date: 2023-08-07T23:02:25+00:00
-categories: Hardware - GPU
+categories: Linux
 ---
 
 Enable GPU on ThinkPad T470, which runs Ubuntu.
@@ -109,7 +109,7 @@ Mon Aug  7 23:06:26 2023
 +-----------------------------------------------------------------------------+
 ```
 
-## cuda
+## Toolkit
 
 ```
 distribution=$(. /etc/os-release;echo $ID$VERSION_ID | sed -e 's/\.//g')
